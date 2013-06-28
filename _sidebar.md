@@ -11,7 +11,7 @@
 ### Prosedyrer
 
 * [Endring av datamodell](https://github.com/Turistforeningen/nasjonalturbase/wiki/Endring-av-datamodell)
-* Ednring av API]
+* Ednring av API
 
 ### Datamodeller
 
