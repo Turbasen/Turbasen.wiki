@@ -16,6 +16,8 @@
 
 Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB.
 
+### Eks: api_key:bob
+
 curl --header "api_key:bob;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
 ```JavaScript
 {
@@ -39,6 +41,8 @@ curl --header "api_key:bob;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd
   }
 }
 ```
+
+### Eks: api_key:ole
 
 curl --header "api_key:ole;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
 ```JavaScript
