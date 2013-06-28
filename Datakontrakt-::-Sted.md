@@ -11,12 +11,12 @@
 | description | String   | 0b1110  | Beskrivelse for stedet |
 | tags        | String[] | 0b1110  | Tagger for stedet |
 | photos      | Object[] | 0b1110  | Bilder for steder |
-| ├── .id        | Number   |||
-| ├── .url       | String   |||
-| ├── .title     | String   |||
-| ├── .desc      | String   |||
-| ├── .attribution | String |||
-| └── .license   | String   |||
+| ├─ .id        | Number   |||
+| ├─ .url       | String   |||
+| ├─ .title     | String   |||
+| ├─ .desc      | String   |||
+| ├─ .attribution | String |||
+| └─ .license   | String   |||
 | ﹤provider﹥ | Object   | 0b1111  | Private provider field |
 
 ## ﹤provider﹥
