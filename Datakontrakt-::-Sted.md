@@ -16,11 +16,11 @@
 
 Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB.
 
-curl --header "api_key:427e2d72;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
+curl --header "api_key:bob;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
 ```JSON
 {
   "id_": "507f1f77bcf86cd799439011"
-  ,"owner": "427e2d72"
+  ,"owner": "bob"
   ,"modified": "2013-06-23 12:34:02"
   ,"license": "cc-by-nc-nd"
   ,"name": "Soltoppen"
@@ -40,11 +40,11 @@ curl --header "api_key:427e2d72;" "http://api.nasjonalturbase.no/sted/507f1f77bc
 }
 ```
 
-curl --header "api_key:538d4ac3;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
+curl --header "api_key:ole;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
 ```JSON
 {
   "id_": "507f1f77bcf86cd799439011"
-  ,"owner": "427e2d72"
+  ,"owner": "bob"
   ,"modified": "2013-06-23 12:34:02"
   ,"license": "cc-by-nc-nd"
   ,"name": "Soltoppen"
@@ -55,7 +55,7 @@ curl --header "api_key:538d4ac3;" "http://api.nasjonalturbase.no/sted/507f1f77bc
   ,"description": "En flott topp for å kunne se på solnedgangen"
   ,"tags" : ["Fjelltopp", "Utsikt", "Solnedgang"]
   ,"_private" : {
-    "alternative_name": "Solnedgangstoppen" // <= lagt inn av 538d4ac3
+    "alternative_name": "Solnedgangstoppen" // <= lagt inn av "ole"
   }
 }
 ```
