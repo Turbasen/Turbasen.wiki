@@ -1,6 +1,8 @@
 ### API
 
 * [Dokumentasjon](https://github.com/Turistforeningen/nasjonalturbase/wiki/Dokumentasjon-av-API)
+* Objekttyper
+* Tilgangsstyring
 
 ### Miljø
 
@@ -15,8 +17,6 @@
 
 ### Datamodeller
 
-* Objekttyper
-* Tilgangsstyring
 * [ntb.steder](https://github.com/Turistforeningen/nasjonalturbase/wiki/Datamodell-::-Sted)
 * ntb.steder (Hytte)
 * ntb.turer
