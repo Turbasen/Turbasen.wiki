@@ -36,7 +36,7 @@ curl --header "api_key:bob;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd
     "id" : 4367
     ,"owner" : {
       "id": 4563
-      ,"name": "Ole Olsen"
+      ,"name": "Bjørn Bruker"
     }
   }
 }
