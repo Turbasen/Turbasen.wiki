@@ -3,7 +3,7 @@
 | Navn        | Type     | Tilgang | Beskrivelse |
 |-------------|----------|---------|-------------|
 | id_         | ObjectId | 0b1010  | Unik MongoDB ObjectID |
-| owner       | String   | 0b1010  | Leverandør-eier av objektet |
+| owner       | String   | 0b1010  | Owner of the object (provider-key) |
 | modified    | String   | 0b1010  | UTC Timestamp for siste endring |
 | license     | String   | 0b1110  | Lisens for objektet |
 | name        | String   | 0b1110  | Stedsnavn |
