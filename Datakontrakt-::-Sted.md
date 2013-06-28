@@ -14,6 +14,8 @@
 
 ## Tilgangskontroll (chmod-ish)
 
+Tilgangskontroll for felter er representert som en 4-bits integer.
+
 * bit 0 - leserettigheter for objekteier (owner_read)
 * bit 1 - skriverettigheter for objekteier (owner_write)
 * bit 2 - leserettigheter for andre (others_read)
