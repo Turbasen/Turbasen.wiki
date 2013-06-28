@@ -8,6 +8,11 @@
 * Stage
 * Dev
 
+### Prosedyrer
+
+* [Endring av datamodell](https://github.com/Turistforeningen/nasjonalturbase/wiki/Endring-av-datamodell)
+* Ednring av API]
+
 ### Datamodeller
 
 * [Sted](https://github.com/Turistforeningen/nasjonalturbase/wiki/Datakontrakt-::-Sted)
