@@ -1,6 +1,6 @@
 ## API keys
 
-## Feltkontroll (chmod-ish)
+## Feltkontroll
 
 Tilgangssyring per felt er representert som en 4-bits integer.
 
