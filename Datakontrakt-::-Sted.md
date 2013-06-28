@@ -1,16 +1,16 @@
 ## Felter
 
-| Navn        | Type     | Tilgang |
-|-------------|----------|---------|
-| id_         | ObjectId | 0b1010  |
-| provider    | String   | 0b1010  |
-| endret      | String   | 0b1010  |
-| lisens      | String   | 0b1110  |
-| navn        | String   | 0b1110  |
-| geojson     | Object   | 0b1110  |
+| Navn        | Type     | Tilgang | Beskrivelse |
+|-------------|----------|---------|-------------|
+| id_         | ObjectId | 0b1010  | Unik MongoDB ObjectID |
+| provider    | String   | 0b1010  | Provider key |
+| endret      | String   | 0b1010  | UTC Timestamp for last edit |
+| lisens      | String   | 0b1110  | Lisens for objekt |
+| navn        | String   | 0b1110  | Stedsnavn |
+| geojson     | Object   | 0b1110  | GeoJSON 
 | beskrivelse | String   | 0b1110  |
 | tags        | String[] | 0b1110  |
-| privat      | Object   | 0b1100  |
+| <provider>  | Object   | 0b1100  |
 
 ## Tilgangskontroll (chmod-ish)
 
