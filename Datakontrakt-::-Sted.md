@@ -12,9 +12,9 @@
 | tags        | String[] | 0b1110  | Tagger for stedet |
 | ﹤provider﹥ | Object   | 0b1111  | Private felt |
 
-## ﹤provider﹥ felt
+## ﹤provider﹥
 
-Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB.
+Providerfeltet er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter hvor de selv ikke er objekteier. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB. Hver innholdsleverandør kan bare se innholdet i sitt eget felt. Dette kan bli endret på sikt.
 
 ### Eks: api_key:bob
 
