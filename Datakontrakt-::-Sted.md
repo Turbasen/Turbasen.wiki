@@ -2,9 +2,9 @@
 
 | Navn | Type     | Tilgang | Oblig | Beskrivelse |
 |------|----------|---------|-------|-------------|
-| id_  | ObjectId | 1010    | JA    |             |
-| eier | String   | 1010    | JA    |             |
-| endret | String | 1010    | 
+| id_  | ObjectId | 0b1010  | JA    |             |
+| eier | String   | 0b1010  | JA    |             |
+| endret | String | 0b1010  | 
 
 ## Tilgangskontroll (chmod-ish)
 
@@ -12,7 +12,7 @@
 
 ### Eksempler
 
-* `0x1111` (15) => read and write for owner and others
-* `0x1100` (12) => read and write owner only
-* `0x1010` (10) => read only for owner and others
-* `0x1000` (8)  => read only for owner
+* `0b1111` (15) => read and write for owner and others
+* `0b1100` (12) => read and write owner only
+* `0b1010` (10) => read only for owner and others
+* `0b1000` (8)  => read only for owner
