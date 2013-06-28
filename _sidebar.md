@@ -15,7 +15,9 @@
 
 ### Datamodeller
 
-* [Sted](https://github.com/Turistforeningen/nasjonalturbase/wiki/Datamodell-::-Sted)
-* Sted (Hytte)
-* Tur
-* Område
+* Objekttyper
+* Tilgangsstyring
+* [ntb.steder](https://github.com/Turistforeningen/nasjonalturbase/wiki/Datamodell-::-Sted)
+* ntb.steder (Hytte)
+* ntb.turer
+* ntb.områder
