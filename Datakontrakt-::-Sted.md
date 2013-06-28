@@ -1,7 +1,7 @@
 ### Felter
 
-* `ObjectId` `id_` unik [MongoDB ObjectID](http://docs.mongodb.org/manual/reference/object-id/)
-* `String` `navn` navn på stedsobjekt
+* id_ `ObjectId` unik [MongoDB ObjectID](http://docs.mongodb.org/manual/reference/object-id/)
+* navn `String` navn på stedsobjekt
 
 | Navn | Type   | Feilteier | Oblig | Beskrivelse |
 |------|--------|-----------|-------|-------------|
