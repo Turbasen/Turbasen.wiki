@@ -3,7 +3,7 @@
 | Navn        | Type     | Tilgang | Beskrivelse |
 |-------------|----------|---------|-------------|
 | id_         | ObjectId | 0b1010  | Unik MongoDB ObjectID |
-| provider    | String   | 0b1010  | Leverandør-eier av objektet |
+| owner       | String   | 0b1010  | Leverandør-eier av objektet |
 | modified    | String   | 0b1010  | UTC Timestamp for siste endring |
 | license     | String   | 0b1110  | Lisens for objektet |
 | name        | String   | 0b1110  | Stedsnavn |
@@ -16,10 +16,11 @@
 
 Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB.
 
+curl --header "api_key:427e2d72;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
 ```JSON
 {
   "id_": "507f1f77bcf86cd799439011"
-  ,"provider": "427e2d72"
+  ,"owner": "427e2d72"
   ,"modified": "2013-06-23 12:34:02"
   ,"license": "cc-by-nc-nd"
   ,"name": "Soltoppen"
@@ -35,6 +36,26 @@ Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen
       "id": 4563
       ,"name": "Ole Olsen"
     }
+  }
+}
+```
+
+curl --header "api_key:538d4ac3;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
+```JSON
+{
+  "id_": "507f1f77bcf86cd799439011"
+  ,"owner": "427e2d72"
+  ,"modified": "2013-06-23 12:34:02"
+  ,"license": "cc-by-nc-nd"
+  ,"name": "Soltoppen"
+  ,"geojson": {
+    "type": "Point"
+    ,"coordinates": [8.432, 52.233, 845]
+  }
+  ,"description": "En flott topp for å kunne se på solnedgangen"
+  ,"tags" : ["Fjelltopp", "Utsikt", "Solnedgang"]
+  ,"_private" : {
+    "alternative_name": "Solnedgangstoppen" // <= lagt inn av 538d4ac3
   }
 }
 ```
