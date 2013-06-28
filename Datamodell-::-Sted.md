@@ -21,7 +21,7 @@
 
 ## ﹤provider﹥
 
-Providerfeltet er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter hvor de selv ikke er objekteier. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB. Hver innholdsleverandør kan bare se innholdet i sitt eget felt. Dette kan bli endret på sikt.
+Providerfeltet er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter hvor de selv ikke er objekteier. NTB har ingen restriksjoner på hva dette feltet kan inneholder da det er opp til hver applikasjon å spesifisere. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB. Hver innholdsleverandør kan bare se innholdet i sitt eget felt. Dette kan bli endret på sikt.
 
 ### Eks: api_key:bob
 
