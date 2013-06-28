@@ -2,7 +2,7 @@
 
 * [Dokumentasjon](https://github.com/Turistforeningen/nasjonalturbase/wiki/Dokumentasjon-av-API)
 * Objekttyper
-* Tilgangsstyring
+* [Tilgangsstyring](https://github.com/Turistforeningen/nasjonalturbase/wiki/Tilgangsstyring)
 
 ### Miljø
 
