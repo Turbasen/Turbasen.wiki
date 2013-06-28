@@ -1,1 +1,0 @@
-Prosedyre for å gjøre endring i datamodell.
