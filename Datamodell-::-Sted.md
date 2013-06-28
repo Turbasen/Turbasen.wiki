@@ -2,15 +2,15 @@
 
 | Navn        | Type     | Tilgang | Beskrivelse |
 |-------------|----------|---------|-------------|
-| id_         | ObjectId | 0b1010  | Unik MongoDB ObjectID |
-| owner       | String   | 0b1010  | Owner of the object (provider-key) |
-| modified    | String   | 0b1010  | UTC Timestamp for siste endring |
-| license     | String   | 0b1110  | Lisens for objektet |
-| name        | String   | 0b1110  | Stedsnavn |
-| geojson     | Object   | 0b1110  | 3D GeoJSON geometry object of type "Point" | 
-| description | String   | 0b1110  | Beskrivelse for stedet |
-| tags        | String[] | 0b1110  | Tagger for stedet |
-| photos      | Object[] | 0b1110  | Bilder for steder |
+| id_         | ObjectId | 0b1010  | Unique MongoDB ObjectID (auto generated) |
+| owner       | String   | 0b1010  | Owner of the Object (provider-key) |
+| modified    | String   | 0b1010  | UTC Timestamp for last edit (auto updated) |
+| license     | String   | 0b1110  | License applicable for 3rd party usage |
+| name        | String   | 0b1110  | |
+| geojson     | Object   | 0b1110  | 3D GeoJSON geometry of type "Point" | 
+| description | String   | 0b1110  | |
+| tags        | String[] | 0b1110  | |
+| photos      | Object[] | 0b1110  | Attached photos |
 | ┣.id        | Number   |||
 | ┣.url       | String   |||
 | ┣.title     | String   |||
