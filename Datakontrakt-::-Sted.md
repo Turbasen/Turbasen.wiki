@@ -11,6 +11,9 @@
 | description | String   | 0b1110  | Beskrivelse for stedet |
 | tags        | String[] | 0b1110  | Tagger for stedet |
 | photos      | Object[] | 0b1110  | Bilder for steder |
+| photos.url  | String   |||
+| photos.title| String   |||
+| photos.desc | String   |||
 | ﹤provider﹥ | Object   | 0b1111  | Private felt |
 
 ## ﹤provider﹥
