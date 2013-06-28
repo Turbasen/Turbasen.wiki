@@ -1,6 +1,6 @@
 ## Felter
 
-| Navn        | Type     | Tilgang | Beskrivelse |
+| Navn        | Type     | [Tilgang](https://github.com/Turistforeningen/nasjonalturbase/wiki/Tilgangsstyring#feltkontroll) | Beskrivelse |
 |-------------|----------|---------|-------------|
 | id_         | ObjectId | 0b1010  | Unique MongoDB ObjectID (auto generated) |
 | owner       | String   | 0b1010  | Owner of the Object (provider-key) |
