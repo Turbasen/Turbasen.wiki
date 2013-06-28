@@ -1,4 +1,4 @@
-## API keys
+## API-nøkler
 
 ## Feltkontroll
 
