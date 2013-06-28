@@ -18,8 +18,8 @@ Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen
 
 ```JSON
 {
-  "id_": "123"
-  ,"provider": "acdef321"
+  "id_": "507f1f77bcf86cd799439011"
+  ,"provider": "427e2d72"
   ,"modified": "2013-06-23 12:34:02"
   ,"license": "cc-by-nc-nd"
   ,"name": "Soltoppen"
