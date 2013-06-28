@@ -1,3 +1,3 @@
 ### Datakontrakter
 
-* [Steder](https://github.com/Turistforeningen/nasjonalturbase/wiki/Datakontrakt-::-Sted)
+* [Sted](https://github.com/Turistforeningen/nasjonalturbase/wiki/Datakontrakt-::-Sted)
