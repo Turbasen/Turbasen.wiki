@@ -31,8 +31,6 @@ Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen
   ,"tags" : ["Fjelltopp", "Utsikt", "Solnedgang"]
   ,"_private" : {
     "id" : 4367
-    ,"ssr_id": 34522
-    ,"checkin": 52
     ,"owner" : {
       "id": 4563
       ,"name": "Ole Olsen"
