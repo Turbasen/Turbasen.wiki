@@ -14,7 +14,7 @@
 
 ## ﹤provider﹥ felt
 
-Providerfelt er privat felt hvor hver innholds-leverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. 
+Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. Feltet vises som `privat` når en innholdsleverandør henter objektet fra NTB.
 
 ## Tilgangskontroll (chmod-ish)
 
