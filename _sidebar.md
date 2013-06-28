@@ -18,6 +18,6 @@
 ### Datamodeller
 
 * [ntb.steder](https://github.com/Turistforeningen/nasjonalturbase/wiki/Datamodell-::-Sted)
-* ntb.steder (Hytte)
+* ntb.steder (hytte)
 * ntb.turer
 * ntb.områder
