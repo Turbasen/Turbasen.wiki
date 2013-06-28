@@ -1,10 +1,16 @@
 ## Felter
 
-| Navn | Type     | Tilgang | Oblig | Beskrivelse |
-|------|----------|---------|-------|-------------|
-| id_  | ObjectId | 0b1010  | JA    |             |
-| eier | String   | 0b1010  | JA    |             |
-| endret | String | 0b1010  | 
+| Navn        | Type     | Tilgang |
+|-------------|----------|---------|
+| id_         | ObjectId | 0b1010  |
+| provider    | String   | 0b1010  |
+| endret      | String   | 0b1010  |
+| lisens      | String   | 0b1110  |
+| navn        | String   | 0b1110  |
+| geojson     | Object   | 0b1110  |
+| beskrivelse | String   | 0b1110  |
+| tags        | String[] | 0b1110  |
+| privat      | Object   | 0b1100  |
 
 ## Tilgangskontroll (chmod-ish)
 
