@@ -10,6 +10,7 @@
 | geojson     | Object   | 0b1110  | Geometri for stedet | 
 | description | String   | 0b1110  | Beskrivelse for stedet |
 | tags        | String[] | 0b1110  | Tagger for stedet |
+| photos      | Object[] | 0b1110  | Bilder for steder |
 | ﹤provider﹥ | Object   | 0b1111  | Private felt |
 
 ## ﹤provider﹥
@@ -32,6 +33,7 @@ curl --header "api_key:bob;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd
   }
   ,"description": "En flott topp for å kunne se på solnedgangen"
   ,"tags" : ["Fjelltopp", "Utsikt", "Solnedgang"]
+  ,"photos" : { […], […],…, […] }
   ,"_private" : { // <= eies av "bob"
     "id" : 4367
     ,"owner" : {
@@ -58,6 +60,7 @@ curl --header "api_key:ole;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd
   }
   ,"description": "En flott topp for å kunne se på solnedgangen"
   ,"tags" : ["Fjelltopp", "Utsikt", "Solnedgang"]
+  ,"photos" : { […], […],…, […] }
   ,"_private" : { // <= eies av "ole"
     "alternative_name": "Solnedgangstoppen"
   }
