@@ -14,7 +14,32 @@
 
 ## ﹤provider﹥ felt
 
-Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. Feltet vises som `privat` når en innholdsleverandør henter objektet fra NTB.
+Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB.
+
+```JSON
+{
+  "id_": "123"
+  ,"provider": "acdef321"
+  ,"modified": "2013-06-23 12:34:02"
+  ,"license": "cc-by-nc-nd"
+  ,"name": "Soltoppen"
+  ,"geojson": {
+    "type": "Point"
+    ,"coordinates": [8.432, 52.233, 845]
+  }
+  ,"description": "En flott topp for å kunne se på solnedgangen"
+  ,"tags" : ["Fjelltopp", "Utsikt", "Solnedgang"]
+  ,"_private" : {
+    "id" : 4367
+    ,"ssr_id": 34522
+    ,"checkin": 52
+    ,"owner" : {
+      "id": 4563
+      ,"name": "Ole Olsen"
+    }
+  }
+}
+```
 
 ## Tilgangskontroll (chmod-ish)
 
