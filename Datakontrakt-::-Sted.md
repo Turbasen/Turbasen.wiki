@@ -12,6 +12,10 @@
 | tags        | String[] | 0b1110  | Tagger for stedet |
 | ﹤provider﹥ | Object   | 0b1111  | Private felt |
 
+## ﹤provider﹥ felt
+
+
+
 ## Tilgangskontroll (chmod-ish)
 
 Tilgangskontroll for felter er representert som en 4-bits integer.
