@@ -14,7 +14,7 @@
 | photos.url  | String   |||
 | photos.title| String   |||
 | photos.desc | String   |||
-| ﹤provider﹥ | Object   | 0b1111  | Private felt |
+| ﹤provider﹥ | Object   | 0b1111  | Private provider field |
 
 ## ﹤provider﹥
 
