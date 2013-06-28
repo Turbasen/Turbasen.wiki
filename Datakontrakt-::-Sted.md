@@ -4,11 +4,11 @@
 |-------------|----------|---------|-------------|
 | id_         | ObjectId | 0b1010  | Unik MongoDB ObjectID |
 | provider    | String   | 0b1010  | Leverandør-eier av objektet |
-| endret      | String   | 0b1010  | UTC Timestamp for siste endring |
-| lisens      | String   | 0b1110  | Lisens for objektet |
-| navn        | String   | 0b1110  | Stedsnavn |
+| modified    | String   | 0b1010  | UTC Timestamp for siste endring |
+| license     | String   | 0b1110  | Lisens for objektet |
+| name        | String   | 0b1110  | Stedsnavn |
 | geojson     | Object   | 0b1110  | Geometri for stedet | 
-| beskrivelse | String   | 0b1110  | Beskrivelse for stedet |
+| description | String   | 0b1110  | Beskrivelse for stedet |
 | tags        | String[] | 0b1110  | Tagger for stedet |
 | ﹤provider﹥ | Object   | 0b1111  | Private felt |
 
