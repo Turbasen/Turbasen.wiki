@@ -10,7 +10,7 @@
 | geojson     | Object   | 0b1110  | GeoJSON 
 | beskrivelse | String   | 0b1110  |
 | tags        | String[] | 0b1110  |
-| <provider>  | Object   | 0b1100  |
+| ﹤provider﹥ | Object   | 0b1100  |
 
 ## Tilgangskontroll (chmod-ish)
 
