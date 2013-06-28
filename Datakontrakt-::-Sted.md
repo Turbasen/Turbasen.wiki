@@ -3,14 +3,14 @@
 | Navn        | Type     | Tilgang | Beskrivelse |
 |-------------|----------|---------|-------------|
 | id_         | ObjectId | 0b1010  | Unik MongoDB ObjectID |
-| provider    | String   | 0b1010  | Provider key |
-| endret      | String   | 0b1010  | UTC Timestamp for last edit |
-| lisens      | String   | 0b1110  | Lisens for objekt |
+| provider    | String   | 0b1010  | Leverandør-eier av objektet |
+| endret      | String   | 0b1010  | UTC Timestamp for siste endring |
+| lisens      | String   | 0b1110  | Lisens for objektet |
 | navn        | String   | 0b1110  | Stedsnavn |
-| geojson     | Object   | 0b1110  | GeoJSON 
-| beskrivelse | String   | 0b1110  |
-| tags        | String[] | 0b1110  |
-| ﹤provider﹥ | Object   | 0b1100  |
+| geojson     | Object   | 0b1110  | Geometri for stedet | 
+| beskrivelse | String   | 0b1110  | Beskrivelse for stedet |
+| tags        | String[] | 0b1110  | Tagger for stedet |
+| ﹤provider﹥ | Object   | 0b1100  | Private felt |
 
 ## Tilgangskontroll (chmod-ish)
 
