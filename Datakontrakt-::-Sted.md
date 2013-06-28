@@ -58,8 +58,8 @@ curl --header "api_key:ole;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd
   }
   ,"description": "En flott topp for å kunne se på solnedgangen"
   ,"tags" : ["Fjelltopp", "Utsikt", "Solnedgang"]
-  ,"_private" : {
-    "alternative_name": "Solnedgangstoppen" // <= lagt inn av "ole"
+  ,"_private" : { // <= eies av "ole"
+    "alternative_name": "Solnedgangstoppen"
   }
 }
 ```
