@@ -10,11 +10,14 @@
 | geojson     | Object   | 0b1110  | Geometri for stedet | 
 | beskrivelse | String   | 0b1110  | Beskrivelse for stedet |
 | tags        | String[] | 0b1110  | Tagger for stedet |
-| ﹤provider﹥ | Object   | 0b1100  | Private felt |
+| ﹤provider﹥ | Object   | 0b1111  | Private felt |
 
 ## Tilgangskontroll (chmod-ish)
 
-{0} owner_read | {1} owner_write | {2} others_read | {3} others_write
+* bit 0 - leserettigheter for objekteier (owner_read)
+* bit 1 - skriverettigheter for objekteier (owner_write)
+* bit 2 - leserettigheter for andre (others_read)
+* bit 3 - skriverettigheter for andre (others_write)
 
 ### Eksempler
 
