@@ -17,7 +17,7 @@
 Providerfelt er privat felt hvor hver innholdsleverandør kan legge inn sin egen objektstruktur – selv på objekter de selv ikke eier. Feltet vises som `_private` når en innholdsleverandør henter objektet fra NTB.
 
 curl --header "api_key:bob;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
-```JSON
+```JavaScript
 {
   "id_": "507f1f77bcf86cd799439011"
   ,"owner": "bob"
@@ -30,7 +30,7 @@ curl --header "api_key:bob;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd
   }
   ,"description": "En flott topp for å kunne se på solnedgangen"
   ,"tags" : ["Fjelltopp", "Utsikt", "Solnedgang"]
-  ,"_private" : {
+  ,"_private" : { // <= eies av "bob"
     "id" : 4367
     ,"owner" : {
       "id": 4563
@@ -41,7 +41,7 @@ curl --header "api_key:bob;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd
 ```
 
 curl --header "api_key:ole;" "http://api.nasjonalturbase.no/sted/507f1f77bcf86cd799439011"
-```JSON
+```JavaScript
 {
   "id_": "507f1f77bcf86cd799439011"
   ,"owner": "bob"
