@@ -7,7 +7,7 @@
 | modified    | String   | 0b1010  | UTC Timestamp for siste endring |
 | license     | String   | 0b1110  | Lisens for objektet |
 | name        | String   | 0b1110  | Stedsnavn |
-| geojson     | Object   | 0b1110  | Geometri for stedet | 
+| geojson     | Object   | 0b1110  | GeoJSON geometry objekt of type "Point" | 
 | description | String   | 0b1110  | Beskrivelse for stedet |
 | tags        | String[] | 0b1110  | Tagger for stedet |
 | photos      | Object[] | 0b1110  | Bilder for steder |
