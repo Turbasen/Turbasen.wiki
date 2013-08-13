@@ -1,12 +1,13 @@
+### Architecture
+
+* [Technology Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Technology-Overview)
+* [MongoDB driver](https://github.com/Turistforeningen/nasjonalturbase/wiki/MongoDB-driver)
+
 ### API
 
 * [Dokumentasjon](https://github.com/Turistforeningen/nasjonalturbase/wiki/Dokumentasjon-av-API)
 * Objekttyper
 * [Tilgangsstyring](https://github.com/Turistforeningen/nasjonalturbase/wiki/Tilgangsstyring)
-
-### Code
-
-* [MongoDB driver](https://github.com/Turistforeningen/nasjonalturbase/wiki/MongoDB-driver)
 
 ### Miljø
 
