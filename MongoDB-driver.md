@@ -1,4 +1,4 @@
-## Documentation
+### Documentation
  
   * [MongoClient](https://github.com/mongodb/node-mongodb-native/tree/master/docs/articles/MongoClient.md)
   * [Collections](https://github.com/mongodb/node-mongodb-native/tree/master/docs/collections.md)
