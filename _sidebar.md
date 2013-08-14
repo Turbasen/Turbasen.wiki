@@ -13,7 +13,7 @@
 
 * Production
 * Stage
-* [Development](Development)
+* [Development](/wiki/Development)
 
 ### Rutiner
 
