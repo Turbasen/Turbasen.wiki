@@ -3,13 +3,13 @@
 * [Technology Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Technology-Overview)
 * [MongoDB driver](https://github.com/Turistforeningen/nasjonalturbase/wiki/MongoDB-driver)
 
-### API
+### Public API
 
 * [Dokumentasjon](https://github.com/Turistforeningen/nasjonalturbase/wiki/Dokumentasjon-av-API)
 * Objekttyper
 * [Tilgangsstyring](https://github.com/Turistforeningen/nasjonalturbase/wiki/Tilgangsstyring)
 
-### Environment
+### Environments
 
 * Production
 * Stage
