@@ -5,7 +5,7 @@ This page attempts to explain how to get started with the core code base of NTB.
 * [Vagrant](http://www.vagrantup.com/)
 * [VirtualBox](https://www.virtualbox.org/)
 
-### NTB Up
+### Getting started
 
 ```shell
 git clone git@github.com:Turistforeningen/nasjonalturbase.git ntb
