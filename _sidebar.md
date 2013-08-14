@@ -9,11 +9,11 @@
 * Objekttyper
 * [Tilgangsstyring](https://github.com/Turistforeningen/nasjonalturbase/wiki/Tilgangsstyring)
 
-### Miljø
+### Environment
 
-* Prod
+* Production
 * Stage
-* Dev
+* [Development](Development)
 
 ### Rutiner
 
