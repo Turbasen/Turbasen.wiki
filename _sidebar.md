@@ -13,7 +13,7 @@
 
 * Production
 * Stage
-* [Development](/wiki/Development)
+* [Development](https://github.com/Turistforeningen/nasjonalturbase/wiki/Development)
 
 ### Rutiner
 
