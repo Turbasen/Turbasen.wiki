@@ -1,9 +1,11 @@
+This page attempts to explain how to get started with the core code base of NTB. `NB` This is not a getting guide for how to use NTB, for that please see this page.   
+
 ### Requirements
 
-* Vagrant
-* VirtualBox
+* [Vagrant](http://www.vagrantup.com/)
+* [VirtualBox](https://www.virtualbox.org/)
 
-### Getting Started
+### NTB Up
 
 ```shell
 git clone git@github.com:Turistforeningen/nasjonalturbase.git ntb
