@@ -2,8 +2,8 @@ This page attempts to explain how to get started with the core code base of NTB.
 
 ### Requirements
 
-* [Vagrant](http://www.vagrantup.com/)
-* [VirtualBox](https://www.virtualbox.org/)
+* [ ] [Vagrant](http://www.vagrantup.com/)
+* [ ] [VirtualBox](https://www.virtualbox.org/)
 
 ### Getting started
 
