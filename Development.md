@@ -5,6 +5,14 @@ This page attempts to explain how to get started with the core code base of NTB.
 * [Vagrant](http://www.vagrantup.com/)
 * [VirtualBox](https://www.virtualbox.org/)
 
+### Vagrant Bootstrap
+
+The Vagrant virtual machine installs all dependencies upon bootstrap and replicates the production environment for NTB. Bootstrap script for Vagrant virtual machine can be found [here](https://github.com/Turistforeningen/nasjonalturbase/blob/master/Vagrantfile).  
+
+1. Installs MongoDB, and NodeJS + NPM via NVM
+2. Copy production database; initiate replica set
+3. Installs NPM package dependencies 
+
 ### Getting started
 
 ```shell
