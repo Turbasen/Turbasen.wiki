@@ -1,1 +1,1 @@
-![NTB System to System Overview](https://docs.google.com/drawings/d/1-zg2GBXm-ak0kaAG3GM9YlwHVG_UmcuUr5mLyN4NKDo/pub)
+![NTB System to System Overview](https://docs.google.com/drawings/d/1-zg2GBXm-ak0kaAG3GM9YlwHVG_UmcuUr5mLyN4NKDo/pub?w=960&h=720)
