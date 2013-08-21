@@ -6,9 +6,10 @@
 
 ### Public API
 
-* [Dokumentasjon](https://github.com/Turistforeningen/nasjonalturbase/wiki/Dokumentasjon-av-API)
-* Objekttyper
-* [Tilgangsstyring](https://github.com/Turistforeningen/nasjonalturbase/wiki/Tilgangsstyring)
+* [Terms of Service](https://github.com/Turistforeningen/nasjonalturbase/wiki/Terms-of-Service)
+* [Technical Documetation](https://github.com/Turistforeningen/nasjonalturbase/wiki/Technical-Documetation)
+* [Data Types](https://github.com/Turistforeningen/nasjonalturbase/wiki/Data-Types)
+* [Access Controll](https://github.com/Turistforeningen/nasjonalturbase/wiki/Access-Controll)
 
 ### Environments
 
