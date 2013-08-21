@@ -14,7 +14,7 @@
 
 * Production
 * Stage
-* [Development](https://github.com/Turistforeningen/nasjonalturbase/wiki/Development)
+* [Localhost](https://github.com/Turistforeningen/nasjonalturbase/wiki/Localhost)
 
 ### Rutiner
 
