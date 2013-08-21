@@ -25,9 +25,9 @@
 
 ### Data Contracts
 
-* [NTB::Område](https://nrknyemedier.atlassian.net/wiki/pages/viewpage.action?pageId=4423687) - [UT::Område](https://nrknyemedier.atlassian.net/wiki/pages/viewpage.action?pageId=4423697)
-* [NTB::Sted](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3ASted) - [UT::Sted](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3ASted) & [UT::Hytte](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3AHytte)
-* [NTB::Tur](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3ATur) - [UT::Tur](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3ATur)
-* [NTB::Arrangement](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3AArrangement) - [UT::Arrangement](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3AArrangement)
+* [NTB::Område](https://nrknyemedier.atlassian.net/wiki/pages/viewpage.action?pageId=4423687) :: [UT::Område](https://nrknyemedier.atlassian.net/wiki/pages/viewpage.action?pageId=4423697)
+* [NTB::Sted](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3ASted) :: [UT::Sted](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3ASted) :: [UT::Hytte](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3AHytte)
+* [NTB::Tur](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3ATur) :: [UT::Tur](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3ATur)
+* [NTB::Arr](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3AArrangement) :: [UT::Arr](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3AArrangement)
 * [NTB::Bilde](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3ABilde)
 * [NTB::Gruppe](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3AGruppe)
