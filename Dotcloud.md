@@ -9,4 +9,5 @@ dotcloud check
 
 ```shell
 dotcloud connect nasjonalturbase
+dotcloud info
 ```
