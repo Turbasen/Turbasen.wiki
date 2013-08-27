@@ -29,3 +29,9 @@ cd ntb
 vagrant up
 vagrant ssh
 ```
+
+### Terminating
+
+```shell
+vagrant destroy
+```
