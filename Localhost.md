@@ -7,11 +7,11 @@ This page attempts to explain how to get started with the core code base of NTB.
 
 ### MongoDB Configuration
 
+Add your MongoDB credentials to the `config/mongodb-auth.txt` file or just copy the default credentials `mongodb://localhost:27017/ntb_test`. These credentials will be used when `MODE` is either `development` or `stage`.
+
 ```bash
 cp config/mongodb-auth-default.txt config/mongodb-auth.txt
 ```
-
-Add your MongoDB credentials to this file, if not `mongodb://localhost:27017/ntb_test` will be used as default. These credentials will be used when `MODE` is either `development` or `stage`.
 
 ### Vagrant Bootstrap
 
