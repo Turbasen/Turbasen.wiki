@@ -14,7 +14,7 @@
 ### Environments
 
 * [Environment Variables](https://github.com/Turistforeningen/nasjonalturbase/wiki/Environment-Variables)
-* [dotCloud](https://github.com/Turistforeningen/nasjonalturbase/wiki/dotCloud)
+* [dotCloud](https://github.com/Turistforeningen/ntb-dotcloud/blob/master/README.md)
 * [MongoHQ](https://github.com/Turistforeningen/nasjonalturbase/wiki/MongoHQ)
 * [Localhost](https://github.com/Turistforeningen/nasjonalturbase/wiki/Localhost)
 
