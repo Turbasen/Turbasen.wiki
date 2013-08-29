@@ -6,5 +6,6 @@
 
 ### Server Config
 
-* `DEBUG` - (`true`|`false`)
-* `MODE` - (`development`|`stage`|`production`)
+* `DEBUG` - debug mode (`true`|`false`)
+* `MODE` - environment mode (`development`|`stage`|`production`)
+* `PORT` - server port (default `8080`)
