@@ -1,0 +1,1 @@
+![dotCloud deployment via drone.io](https://docs.google.com/drawings/d/1-BY7IVfssZM0BbLBp2PEGjRB3lmD_3FzNqndI2UVh9w/pub?w=960&amp;h=720)
