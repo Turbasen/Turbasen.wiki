@@ -25,7 +25,7 @@
 
 ### Procedures
 
-* Deploy
+* [Deployment](https://github.com/Turistforeningen/nasjonalturbase/wiki/Deployment)
 * Database Update
 * Data Contract Change
 * Public API Change
