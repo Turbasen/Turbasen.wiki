@@ -30,11 +30,11 @@
 * Data Contract Change
 * Public API Change
 
-### Data Contracts
+### Data Standards
 
-* [NTB::Område](https://nrknyemedier.atlassian.net/wiki/pages/viewpage.action?pageId=4423687) :: [UT::Område](https://nrknyemedier.atlassian.net/wiki/pages/viewpage.action?pageId=4423697)
-* [NTB::Sted](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3ASted) :: [UT::Sted](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3ASted) :: [UT::Hytte](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3AHytte)
-* [NTB::Tur](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3ATur) :: [UT::Tur](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3ATur)
-* [NTB::Arr](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3AArrangement) :: [UT::Arr](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+UT%3A%3AArrangement)
-* [NTB::Bilde](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3ABilde)
-* [NTB::Gruppe](https://nrknyemedier.atlassian.net/wiki/display/UT/Datakontrakt+NTB%3A%3AGruppe)
+* [Bilder](http://documentation.nasjonalturbase.no/data/bilder.html)
+* [Arrangementer](http://documentation.nasjonalturbase.no/data/arrangementer.html)
+* [Områder](http://documentation.nasjonalturbase.no/data/områder.html)
+* [Turer](http://documentation.nasjonalturbase.no/data/turer.html)
+* [Hytter](http://documentation.nasjonalturbase.no/data/hytter.html)
+* [Grupper](http://documentation.nasjonalturbase.no/data/grupper.html)
