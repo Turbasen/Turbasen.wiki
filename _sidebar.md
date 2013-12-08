@@ -2,14 +2,11 @@
 
 * [Architecture Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Architecture-Overview)
 * [Technology Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Technology-Overview)
-* [MongoDB driver](https://github.com/Turistforeningen/nasjonalturbase/wiki/MongoDB-driver)
+* [Database Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Database-Overview)
 
 ### Public API
 
-* [Terms of Service](https://github.com/Turistforeningen/nasjonalturbase/wiki/Terms-of-Service)
-* [Technical Documetation](https://github.com/Turistforeningen/nasjonalturbase/wiki/Technical-Documetation)
-* [Data Types](https://github.com/Turistforeningen/nasjonalturbase/wiki/Data-Types)
-* [Access Controll](https://github.com/Turistforeningen/nasjonalturbase/wiki/Access-Controll)
+* [Technical Documetation](http://documentation.nasjonalturbase.no/api.html)
 
 ### Environments
 
