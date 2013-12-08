@@ -32,9 +32,9 @@
 
 ### Data Standards
 
-* [Bilder](http://documentation.nasjonalturbase.no/data/bilder.html)
 * [Arrangementer](http://documentation.nasjonalturbase.no/data/arrangementer.html)
-* [Områder](http://documentation.nasjonalturbase.no/data/områder.html)
-* [Turer](http://documentation.nasjonalturbase.no/data/turer.html)
-* [Hytter](http://documentation.nasjonalturbase.no/data/hytter.html)
+* [Bilder](http://documentation.nasjonalturbase.no/data/bilder.html)
 * [Grupper](http://documentation.nasjonalturbase.no/data/grupper.html)
+* [Områder](http://documentation.nasjonalturbase.no/data/områder.html)
+* [Steder](http://documentation.nasjonalturbase.no/data/steder.html)
+* [Turer](http://documentation.nasjonalturbase.no/data/turer.html)
