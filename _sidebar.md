@@ -23,6 +23,7 @@
 ### Procedures
 
 * [Deployment](https://github.com/Turistforeningen/nasjonalturbase/wiki/Deployment)
+* [Test Data Update](https://github.com/Turistforeningen/nasjonalturbase/wiki/Test-Data-Change)
 * Database Update
 * Data Contract Change
 * Public API Change
