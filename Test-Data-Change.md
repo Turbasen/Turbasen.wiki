@@ -1,6 +1,6 @@
-The best way to perform changes to the test data (located in `test/data` directory) is to import it into your local MongoDB database and carry out the changes there.
+The best way to perform changes to the test data (located in `test/data` directory) is to import the test data into your local MongoDB database and carry out the changes there.
 
-Alternatively you can make changes directly to the test data files, if you do this you can skip these steps.
+`NB` Alternatively you can make changes directly to the test data files, if you do this you can skip these steps, but be extremely careful that you don't corrupt the test data.
 
 ## Import Test Data to Local MongoDB
 
