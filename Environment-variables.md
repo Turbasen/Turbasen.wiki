@@ -1,11 +1,19 @@
-### MongoDB
-
-* `MONGO_URI` - `mongodb://user:pass@host:port/db`
-
 ### Server Config
 
 | Name | Values | Description |
 |------|--------|-------------|
-| `SILENT` | `true` `false` | silence all console output |
 | `NODE_ENV` | `development` `stage` `production` | environment mode |
-| `WWW_PORT` | `8080` | server port |
+| `PORT_WWW` | `8080` | server port |
+
+### MongoDB
+
+| Name | Values | Description |
+|------|--------|-------------|
+| `MONGO_URI` | `mongodb://localhost:27017/test` | MongoDB uri |
+
+### Redis
+
+| Name | Values | Description |
+|------|--------|-------------|
+| `DOTCLOUD_CACHE_REDIS_HOST` | `localhost` | Redis host |
+| `DOTCLOUD_CACHE_REDIS_PORT` | `6379` | Redis port |
