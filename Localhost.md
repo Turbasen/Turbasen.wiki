@@ -10,7 +10,8 @@ This page attempts to explain how to set up and get Nasjonal Turbase running on 
 Upon boot Vagrant does the following;
 
 1. Installs Node.JS, MongoDB, and Redis
-2. Installs NPM package dependencies 
+2. Installs NPM package dependencies
+3. Installs dotCloud CLI
 
 ### Start
 
