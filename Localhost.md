@@ -25,3 +25,13 @@ vagrant up && vagrant ssh
 ```shell
 vagrant destroy
 ```
+
+## MongoDB
+
+### Config
+
+`/etc/mongodb.conf`
+
+### Data path
+
+`/var/lib/mongodb`
