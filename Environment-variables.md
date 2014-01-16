@@ -4,6 +4,8 @@
 
 ### Server Config
 
-* `SILENT` - silence all console output (`true`|`false`)
-* `NODE_ENV` - environment mode (`development`|`stage`|`production`)
-* `PORT` - server port (default `8080`)
+| Name | Values | Description |
+|------|--------|-------------|
+| `SILENT` | `true`|`false` | silence all console output |
+| `NODE_ENV` | `development`|`stage`|`production` | environment mode |
+| `WWW_PORT` | `8080` | server port |
