@@ -1,8 +1,8 @@
 ### Architecture
 
-* [Architecture Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Architecture-Overview)
-* [Technology Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Technology-Overview)
-* [Database Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Database-Overview)
+* [Architecture Overview](Architecture-Overview)
+* [Technology Overview](Technology-Overview)
+* [Database Overview](Database-Overview)
 * [Cache Overview](Cache-Overview)
 
 ### Public API
