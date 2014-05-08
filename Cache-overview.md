@@ -2,11 +2,10 @@ All ephemeral or temporal data is stored in the [Redis](http://redis.io) cache. 
 
 There are three main types of data stored in the cache:
 
-**1. Document data** – a small subset of each document is saved to the cache so it can be referenced without having to query the primary data storage (slow). This is also used for existence checking and access control.
+* **Document data** – a small subset of each document is saved to the cache so it can be referenced without having to query the primary data storage (slow). This is also used for existence checking and access control.
+* **Statistics** – aggregated statistics on documents, database and cache requests are counted in cache before regularly written to the database (every hour).
 
-**2. Statistics** – aggregated statistics on documents, database and cache requests are counted in cache before regularly written to the database (every hour).
-
-**3. User Data** – user data necessary for API authentication and rate limiting is also stored in the cache.
+* **User Data** – user data necessary for API authentication and rate limiting is also stored in the cache.
 
 ## Document Data
 
