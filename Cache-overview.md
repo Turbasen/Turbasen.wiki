@@ -12,7 +12,7 @@ Ephemeral data for each document is stored in the cache. This contains only a fi
 
 ### {type}:{id}
 
-![foo](https://docs.google.com/drawings/d/19gaaNzZ8jE1GALWdLfXscRUsuPFefEp7YIDNF2v3xGw/pub?w=960&h=720)
+![foo](https://docs.google.com/drawings/d/19gaaNzZ8jE1GALWdLfXscRUsuPFefEp7YIDNF2v3xGw/pub?w=960&h=150)
 
 http://redis.io/topics/data-types#hashes
 
@@ -30,7 +30,7 @@ http://redis.io/topics/data-types#hashes
 
 ### recent:{type}
 
-![Recent documents for type](https://docs.google.com/drawings/d/1vzW-Z9gXwsMP-jx-iLzAI5qI7fY_n1zudfCJU0UhKmI/pub?w=960&h=720)
+![Recent documents for type](https://docs.google.com/drawings/d/1vzW-Z9gXwsMP-jx-iLzAI5qI7fY_n1zudfCJU0UhKmI/pub?w=960&h=150)
 
 http://redis.io/topics/data-types#lists
 
