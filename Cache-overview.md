@@ -12,6 +12,8 @@ Ephemeral data for each document is stored in the cache. This contains only a fi
 
 ### {type}:{id}
 
+![foo](https://docs.google.com/drawings/d/19gaaNzZ8jE1GALWdLfXscRUsuPFefEp7YIDNF2v3xGw/pub?w=960&h=720)
+
 http://redis.io/topics/data-types#hashes
 
 | field | comment |
