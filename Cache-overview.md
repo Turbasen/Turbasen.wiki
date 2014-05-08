@@ -10,6 +10,10 @@ There are three main types of data stored in the cache:
 
 Ephemeral data for each document is stored in the cache. This contains only a fields from the original document data and is used for a quick reference and linking to other documents.
 
+### {type}:{id}
+
+http://redis.io/topics/data-types#hashes
+
 | field | comment |
 |-------|---------|
 | tilbyder | Quick reference for access control | 
@@ -21,12 +25,6 @@ Ephemeral data for each document is stored in the cache. This contains only a fi
 | steder | Quick reference for linking | 
 | bilder | Quick reference for linking | 
 | grupper | Quick reference for linking | 
-
-### {type}:{id}
-
-
-
-http://redis.io/topics/data-types#hashes
 
 ### recent:{type}
 
