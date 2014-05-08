@@ -28,6 +28,8 @@ http://redis.io/topics/data-types#hashes
 
 ### recent:{type}
 
+![Recent documents for type](https://docs.google.com/drawings/d/1vzW-Z9gXwsMP-jx-iLzAI5qI7fY_n1zudfCJU0UhKmI/pub?w=960&h=720)
+
 http://redis.io/topics/data-types#lists
 
 ## Statistics
