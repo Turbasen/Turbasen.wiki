@@ -3,6 +3,7 @@
 * [Architecture Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Architecture-Overview)
 * [Technology Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Technology-Overview)
 * [Database Overview](https://github.com/Turistforeningen/nasjonalturbase/wiki/Database-Overview)
+* [Cache Overview](Cache-Overview)
 
 ### Public API
 
