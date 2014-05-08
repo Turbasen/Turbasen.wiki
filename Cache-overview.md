@@ -1,6 +1,12 @@
-All ephemeral or temporal data is stored in the [Redis](http://redis.io) cache. This data is can either be rebuilt from primary storage – [MongoDB](http://www.mongodb.org) – or is not deemed mission critical and is regularly saved elsewhere.
+All ephemeral or temporal data is stored in the [Redis](http://redis.io) cache. This data is can either be rebuilt from primary data storage – [MongoDB](http://www.mongodb.org) – or is not deemed mission critical and is regularly saved elsewhere.
 
-`Warning` cache data is not written persistently to disk – and hence any data stored in the cache can be lost. No guarantees given. 
+There are three main types of data stored in the cache:
+
+**1. Document data** – a small subset of each document is saved to the cache so it can be referenced without having to query the primary data storage (slow). This is also used for existence checking and access control.
+
+**2. Statistics** – aggregated statistics on documents, database and cache requests are counted in cache before regularly written to the database (every hour).
+
+**3. User Data** – user data necessary for API authentication and rate limiting is also stored in the cache.
 
 ## Document Data
 
@@ -37,3 +43,7 @@ http://redis.io/topics/data-types#hashes
 ### sys:cache
 
 http://redis.io/topics/data-types#hashes
+
+## User Data
+
+### user:{key}
