@@ -38,6 +38,8 @@ http://redis.io/topics/data-types#lists
 
 ### sys:db
 
+![foo](https://docs.google.com/drawings/d/1dcjauEU3yQh-VDhY8U8aSJmyX8FAbtvgqgFGOlpbJNU/pub?w=957&h=225)
+
 http://redis.io/topics/data-types#hashes
 
 ### sys:cache
