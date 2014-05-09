@@ -6,7 +6,7 @@ There are three main types of data stored in the cache:
 * [**Statistics**](#statistics) – aggregated statistics on documents, database and cache requests are counted in cache before regularly written to the database (every hour).
 * [**User Data**](#user-data) – user data necessary for API authentication and rate limiting is also stored in the cache.
 
-## Document Data
+## Documents
 
 Ephemeral data for each document is stored in the cache. This contains only a fields from the original document data and is used for a quick reference and linking to other documents.
 
